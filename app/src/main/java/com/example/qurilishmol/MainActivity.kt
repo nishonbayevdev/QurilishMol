@@ -40,7 +40,7 @@ import androidx.compose.ui.unit.sp
 import androidx.compose.ui.viewinterop.AndroidView
 
 // Admin panel bilan ulangan sayt manzili. Sayt havolasi o'zgarsa, faqat shu qatorni almashtiring.
-const val SITE_URL = "https://claude.ai/artifact/BcKLfV4TFoeBEjBiz73qk4"
+const val SITE_URL = "https://nishonbayevdev.github.io/QurilishMol/"
 
 private val Orange = Color(0xFFE8862A)
 private val Cream = Color(0xFFF4F4EF)

@@ -1,0 +1,66 @@
+{
+ "a": {
+  "l": "umid",
+  "h": "5eab731ac4b6e8ab3a14f562a0a1b42bb3f3f963a103bfc30dc9954886442db6"
+ },
+ "s": {
+  "ph": "+998 90 123 45 67",
+  "ad": "Toshkent, namuna ko’chasi 1",
+  "hr": "Har kuni 08:00 dan 19:00 gacha",
+  "ab": "Qurilish uchun kerakli barcha mollar bir joyda. Narx va mavjudligini telefon orqali bilib oling.",
+  "h1": "Qurilish uchun hamma narsa",
+  "h1b": "bir joyda",
+  "hp": "Sement, g’isht, armatura, bo’yoq va boshqa mollar. Narx va mavjudligini telefon orqali bilib oling.",
+  "st": [
+   {
+    "v": 500,
+    "l": "mahsulot"
+   },
+   {
+    "v": 10,
+    "l": "yillik tajriba"
+   },
+   {
+    "v": 7,
+    "l": "kun ochiq"
+   }
+  ],
+  "im": [
+   "",
+   "",
+   ""
+  ]
+ },
+ "p": [
+  {
+   "n": "Sement M400",
+   "c": "Sement",
+   "p": 62000
+  },
+  {
+   "n": "Sement M500",
+   "c": "Sement",
+   "p": 68000
+  },
+  {
+   "n": "Qizil g’isht",
+   "c": "G’isht",
+   "p": 1200
+  },
+  {
+   "n": "Armatura 12 mm",
+   "c": "Armatura",
+   "p": 9500
+  },
+  {
+   "n": "Fasad bo’yoq 10 kg",
+   "c": "Bo’yoq",
+   "p": 185000
+  },
+  {
+   "n": "Mixlar, 1 kg",
+   "c": "Mix va vint",
+   "p": 18000
+  }
+ ]
+}
